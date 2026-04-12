@@ -1,8 +1,8 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>org.jetbrains.plugins.template</id>
-    <name>IntelliJ Platform Plugin Template</name>
-    <vendor>JetBrains</vendor>
+    <id>com.szymonolkowski.git_explainer</id>
+    <name>Conflict Mentor</name>
+    <vendor>Szymon Dev</vendor>
 
     <depends>com.intellij.modules.platform</depends>
 
@@ -12,4 +12,14 @@
         <toolWindow factoryClass="org.jetbrains.plugins.template.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
         <postStartupActivity implementation="org.jetbrains.plugins.template.startup.MyProjectActivity" />
     </extensions>
+
+    <actions>
+        <action id="ExplainConflictAction"
+                class="ExplainConflictAction"
+                text="AI: Explain Git Conflict"
+                description="Ask AI about selected conflict">
+
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
+    </actions>
 </idea-plugin>
